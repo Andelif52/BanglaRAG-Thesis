@@ -1,0 +1,34 @@
+{
+  "script_sha256": "b05de889ac823c4f3dd1960deaa58de61d793eb32939fbd9242b454294c07b22",
+  "pilot_script_sha256": "ea8bb0a4943aeddd2c69c5628807d2a7b9be19fde048a811c2c3524c78191036",
+  "qa_sha256": "45129c33e316485eb5c4e21aad93acc74e0009af6780c32bab9e1bc56dfbb9b2",
+  "corpus_sha256": "6cffb9f20d82b487e53b14ac28f5bfe0ca342d137bcd02f0331af09efbc7c74a",
+  "ranking_hashes": {
+    "bm25": "40c4e17f5a64a7d5fcad1ccd4064c5178a2ee2b95b65edf0148a6017bd0901e0",
+    "mm50": "5c12ffdd7b50ca82fcc91f3242c22935eeb06a6f45e02bc64c37c1b7cec6ce4c",
+    "bge50": "1f8cc52be67ad41e2f86b00f6e3994a7564914878f8720a5d456a347906dd2c7",
+    "e5": "dd8dfe0033b1315e6ee898ef9fa93daf822c8d61dbd99a7366e84fd993398114",
+    "bge": "da2f7e77e7ec55a4042ad8d40339ee3c0ce7dd3e3c9c987bb43647a6939243b6",
+    "rrfe5": "2fb87e0ec4d96685b6a9c4c5bdc0d4342767233904d74d57e4b0f701a326a080",
+    "rrfbge": "6282fe4e6b37e1d4324235de51633c4ff6548854cc612a4419c194596ead371f",
+    "bge100": "c9166697c2ccd7694b379d7a87ef037865986c014d004edda9694f3800286a1c",
+    "exp10": "5935d00885d61c71a4e3c826cd7b29c0f61fc3ec4438264cb1c006e05da82daa"
+  },
+  "plan_sha256": "953fce35f123bde35873af704fa085276b9b2cda97ffe0a197c9530ce1000e66",
+  "generator": "qwen3.5:4b-q4_K_M",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "ollama": {
+    "version": "0.40.22"
+  },
+  "python": "3.11.9",
+  "seed": 20261211,
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 256
+  },
+  "system": "আপনি একজন বাংলা প্রশ্নোত্তর সহকারী। প্রশ্নের সরাসরি, সংক্ষিপ্ত ও নির্ভুল উত্তর বাংলায় দিন। প্রশ্নের সব অংশের উত্তর দিন। প্রাসঙ্গিক তথ্য দেওয়া থাকলে কেবল সেই তথ্যের ভিত্তিতে উত্তর দিন। উত্তর জানা না থাকলে বা প্রদত্ত তথ্য যথেষ্ট না হলে তা স্পষ্টভাবে জানান। অপ্রয়োজনীয় ব্যাখ্যা বা চিন্তার ধাপ লিখবেন না।",
+  "think": false,
+  "top_k": 3
+}

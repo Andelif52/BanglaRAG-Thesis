@@ -1,0 +1,2 @@
+﻿total_chunks,unique_docs,total_qa_pairs,alternative_evidence,complementary_evidence,unique_qa_chunks,gold_chunk_assignments,evidence_groups,avg_chunk_words,median_chunk_words,min_chunk_words,max_chunk_words,avg_qa_per_relevant_chunk,max_qa_per_relevant_chunk
+481510,181333,2004,1020,984,1328,4584,2990,201.80367178251748,256.0,3,256,3.4518072289156625,13

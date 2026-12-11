@@ -1,0 +1,15 @@
+figure,description,source_data
+01_single_gold_recall,Single-gold retrieval: recall at K,single_gold_metrics.csv
+02_multiple_gold_recall,Multiple-gold retrieval: recall at K,multiple_gold_metrics.csv
+03a_single_gold_ranking,Single-gold ranking quality,single_gold_metrics.csv
+03b_multiple_gold_ranking,Multiple-gold ranking quality,multiple_gold_metrics.csv
+04_complete_evidence,Multiple-gold retrieval: complete evidence at K,multiple_gold_metrics.csv
+05_evidence_by_type,Complete evidence by question type,multiple_gold_metrics.csv
+06_reranking_efficiency,Reranking latency and Recall@10,multiple_gold_metrics.csv
+07_generation_f1,End-to-end generation: token F1,generation_metrics.csv
+08_generation_em,End-to-end generation: exact match,generation_metrics.csv
+09_generation_evidence,Evidence supplied for generation,generation_metrics.csv
+10_generation_f1_by_type,Generation F1 by question type,generation_metrics.csv
+11_f1_by_evidence_completeness,Answer F1 and evidence completeness,f1_by_evidence_completeness.csv
+12_generation_latency,Generation latency by condition,generation_metrics.csv
+13_corrected_bm25_candidate_expansion,Corrected candidate expansion chart,single_gold_candidate_expansion.csv

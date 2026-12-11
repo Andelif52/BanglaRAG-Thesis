@@ -1,0 +1,96 @@
+[2026-11-30 03:42:34] Experiment 5 starting. Physical Experiment-3 = dense/RRF; physical Experiment-4 = BM25 depth/rerank.
+[2026-11-30 03:42:34] All 1,957 QA rows aligned; all 1,957 RRF rankings/scores reconstructed; BM25 top-100 rerank candidate sets verified.
+[2026-11-30 03:42:35] Streaming corpus; retaining only 50,449 distinct hybrid passages...
+[2026-11-30 03:42:36] Corpus rows checked: 100,000
+[2026-11-30 03:42:37] Corpus rows checked: 200,000
+[2026-11-30 03:42:38] Corpus rows checked: 300,000
+[2026-11-30 03:42:39] Corpus rows checked: 400,000
+[2026-11-30 03:42:40] Corpus and all referenced candidate IDs verified; historical metrics reproduced.
+[2026-11-30 03:42:52] GPU: NVIDIA GeForce RTX 3060 | torch: 2.5.1+cu121 | sentence-transformers: 5.5.1 | transformers: 4.44.2
+[2026-11-30 03:42:58] Model: BAAI/bge-reranker-v2-m3 | resolved revision: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e | max_length=512 | batch=16
+[2026-11-30 03:42:58] Resuming from 0/1,957 completed queries.
+[2026-11-30 03:43:01] GPU warmup and score checks passed.
+[2026-11-30 03:43:04] Completed 1/1,957 | latest rerank 2869.1 ms | checkpoint committed
+[2026-11-30 03:44:15] Completed 25/1,957 | latest rerank 2938.3 ms | checkpoint committed
+[2026-11-30 03:45:29] Completed 50/1,957 | latest rerank 2959.2 ms | checkpoint committed
+[2026-11-30 03:46:43] Completed 75/1,957 | latest rerank 3000.0 ms | checkpoint committed
+[2026-11-30 03:47:57] Completed 100/1,957 | latest rerank 3019.5 ms | checkpoint committed
+[2026-11-30 03:49:11] Completed 125/1,957 | latest rerank 2930.6 ms | checkpoint committed
+[2026-11-30 03:50:24] Completed 150/1,957 | latest rerank 2946.7 ms | checkpoint committed
+[2026-11-30 03:51:37] Completed 175/1,957 | latest rerank 2960.0 ms | checkpoint committed
+[2026-11-30 03:52:52] Completed 200/1,957 | latest rerank 2954.8 ms | checkpoint committed
+[2026-11-30 03:54:06] Completed 225/1,957 | latest rerank 2486.4 ms | checkpoint committed
+[2026-11-30 03:55:20] Completed 250/1,957 | latest rerank 2955.2 ms | checkpoint committed
+[2026-11-30 03:56:35] Completed 275/1,957 | latest rerank 3019.7 ms | checkpoint committed
+[2026-11-30 03:57:47] Completed 300/1,957 | latest rerank 2905.9 ms | checkpoint committed
+[2026-11-30 03:59:01] Completed 325/1,957 | latest rerank 2912.0 ms | checkpoint committed
+[2026-11-30 04:00:14] Completed 350/1,957 | latest rerank 2963.4 ms | checkpoint committed
+[2026-11-30 04:01:27] Completed 375/1,957 | latest rerank 2909.2 ms | checkpoint committed
+[2026-11-30 04:02:40] Completed 400/1,957 | latest rerank 2859.8 ms | checkpoint committed
+[2026-11-30 04:03:53] Completed 425/1,957 | latest rerank 2756.4 ms | checkpoint committed
+[2026-11-30 04:05:05] Completed 450/1,957 | latest rerank 2906.9 ms | checkpoint committed
+[2026-11-30 04:06:18] Completed 475/1,957 | latest rerank 2900.8 ms | checkpoint committed
+[2026-11-30 04:07:30] Completed 500/1,957 | latest rerank 2858.8 ms | checkpoint committed
+[2026-11-30 04:08:42] Completed 525/1,957 | latest rerank 2915.1 ms | checkpoint committed
+[2026-11-30 04:09:53] Completed 550/1,957 | latest rerank 2921.1 ms | checkpoint committed
+[2026-11-30 04:11:05] Completed 575/1,957 | latest rerank 2928.4 ms | checkpoint committed
+[2026-11-30 04:12:17] Completed 600/1,957 | latest rerank 2906.9 ms | checkpoint committed
+[2026-11-30 04:13:29] Completed 625/1,957 | latest rerank 2909.0 ms | checkpoint committed
+[2026-11-30 04:14:40] Completed 650/1,957 | latest rerank 2880.1 ms | checkpoint committed
+[2026-11-30 04:15:51] Completed 675/1,957 | latest rerank 2883.7 ms | checkpoint committed
+[2026-11-30 04:17:04] Completed 700/1,957 | latest rerank 2966.9 ms | checkpoint committed
+[2026-11-30 04:18:17] Completed 725/1,957 | latest rerank 2959.0 ms | checkpoint committed
+[2026-11-30 04:19:30] Completed 750/1,957 | latest rerank 2899.5 ms | checkpoint committed
+[2026-11-30 04:20:43] Completed 775/1,957 | latest rerank 2934.2 ms | checkpoint committed
+[2026-11-30 04:21:56] Completed 800/1,957 | latest rerank 2862.3 ms | checkpoint committed
+[2026-11-30 04:23:09] Completed 825/1,957 | latest rerank 2876.7 ms | checkpoint committed
+[2026-11-30 04:24:22] Completed 850/1,957 | latest rerank 2883.1 ms | checkpoint committed
+[2026-11-30 04:25:35] Completed 875/1,957 | latest rerank 2905.3 ms | checkpoint committed
+[2026-11-30 04:26:48] Completed 900/1,957 | latest rerank 2925.7 ms | checkpoint committed
+[2026-11-30 04:28:01] Completed 925/1,957 | latest rerank 2909.7 ms | checkpoint committed
+[2026-11-30 04:29:14] Completed 950/1,957 | latest rerank 2910.9 ms | checkpoint committed
+[2026-11-30 04:30:27] Completed 975/1,957 | latest rerank 2969.4 ms | checkpoint committed
+[2026-11-30 04:31:41] Completed 1,000/1,957 | latest rerank 2886.4 ms | checkpoint committed
+[2026-11-30 04:32:54] Completed 1,025/1,957 | latest rerank 2896.9 ms | checkpoint committed
+[2026-11-30 04:34:07] Completed 1,050/1,957 | latest rerank 2900.8 ms | checkpoint committed
+[2026-11-30 04:35:20] Completed 1,075/1,957 | latest rerank 2899.9 ms | checkpoint committed
+[2026-11-30 04:36:34] Completed 1,100/1,957 | latest rerank 2913.4 ms | checkpoint committed
+[2026-11-30 04:37:47] Completed 1,125/1,957 | latest rerank 2969.8 ms | checkpoint committed
+[2026-11-30 04:39:00] Completed 1,150/1,957 | latest rerank 2970.0 ms | checkpoint committed
+[2026-11-30 04:40:14] Completed 1,175/1,957 | latest rerank 2970.6 ms | checkpoint committed
+[2026-11-30 04:41:27] Completed 1,200/1,957 | latest rerank 2952.1 ms | checkpoint committed
+[2026-11-30 04:42:40] Completed 1,225/1,957 | latest rerank 2967.5 ms | checkpoint committed
+[2026-11-30 04:43:54] Completed 1,250/1,957 | latest rerank 2891.8 ms | checkpoint committed
+[2026-11-30 04:45:07] Completed 1,275/1,957 | latest rerank 2945.0 ms | checkpoint committed
+[2026-11-30 04:46:19] Completed 1,300/1,957 | latest rerank 2885.1 ms | checkpoint committed
+[2026-11-30 04:47:32] Completed 1,325/1,957 | latest rerank 2929.0 ms | checkpoint committed
+[2026-11-30 04:48:45] Completed 1,350/1,957 | latest rerank 2913.1 ms | checkpoint committed
+[2026-11-30 04:49:59] Completed 1,375/1,957 | latest rerank 2932.7 ms | checkpoint committed
+[2026-11-30 04:51:13] Completed 1,400/1,957 | latest rerank 2959.0 ms | checkpoint committed
+[2026-11-30 04:52:27] Completed 1,425/1,957 | latest rerank 2929.0 ms | checkpoint committed
+[2026-11-30 04:53:40] Completed 1,450/1,957 | latest rerank 2958.8 ms | checkpoint committed
+[2026-11-30 04:54:53] Completed 1,475/1,957 | latest rerank 2957.1 ms | checkpoint committed
+[2026-11-30 04:56:06] Completed 1,500/1,957 | latest rerank 2901.0 ms | checkpoint committed
+[2026-11-30 04:57:18] Completed 1,525/1,957 | latest rerank 2889.4 ms | checkpoint committed
+[2026-11-30 04:58:30] Completed 1,550/1,957 | latest rerank 2788.5 ms | checkpoint committed
+[2026-11-30 04:59:43] Completed 1,575/1,957 | latest rerank 2929.1 ms | checkpoint committed
+[2026-11-30 05:00:56] Completed 1,600/1,957 | latest rerank 2931.8 ms | checkpoint committed
+[2026-11-30 05:02:09] Completed 1,625/1,957 | latest rerank 2892.8 ms | checkpoint committed
+[2026-11-30 05:03:21] Completed 1,650/1,957 | latest rerank 2892.1 ms | checkpoint committed
+[2026-11-30 05:04:34] Completed 1,675/1,957 | latest rerank 2890.0 ms | checkpoint committed
+[2026-11-30 05:05:46] Completed 1,700/1,957 | latest rerank 2908.1 ms | checkpoint committed
+[2026-11-30 05:07:00] Completed 1,725/1,957 | latest rerank 2886.2 ms | checkpoint committed
+[2026-11-30 05:08:13] Completed 1,750/1,957 | latest rerank 2907.2 ms | checkpoint committed
+[2026-11-30 05:09:26] Completed 1,775/1,957 | latest rerank 2944.4 ms | checkpoint committed
+[2026-11-30 05:10:39] Completed 1,800/1,957 | latest rerank 2883.0 ms | checkpoint committed
+[2026-11-30 05:11:51] Completed 1,825/1,957 | latest rerank 2893.9 ms | checkpoint committed
+[2026-11-30 05:13:04] Completed 1,850/1,957 | latest rerank 2894.0 ms | checkpoint committed
+[2026-11-30 05:14:16] Completed 1,875/1,957 | latest rerank 2882.6 ms | checkpoint committed
+[2026-11-30 05:15:29] Completed 1,900/1,957 | latest rerank 2924.2 ms | checkpoint committed
+[2026-11-30 05:16:41] Completed 1,925/1,957 | latest rerank 2912.9 ms | checkpoint committed
+[2026-11-30 05:17:54] Completed 1,950/1,957 | latest rerank 2946.6 ms | checkpoint committed
+[2026-11-30 05:18:14] Completed 1,957/1,957 | latest rerank 2914.5 ms | checkpoint committed
+[2026-11-30 05:18:15] Final metrics: {"method": "Hybrid_RRF_BM25_BGE_M3_Top50_plus_BGE_Reranker", "num_queries": 1957, "candidate_top_n": 50, "recall@1": 0.5467552376085846, "mrr@1": 0.5467552376085846, "ndcg@1": 0.5467552376085846, "recall@3": 0.743995912110373, "mrr@3": 0.636007494464316, "ndcg@3": 0.663840885020809, "recall@5": 0.7945835462442514, "mrr@5": 0.6475813319707034, "ndcg@5": 0.6846872732241998, "recall@10": 0.8436382217680123, "mrr@10": 0.6545915760274471, "ndcg@10": 0.7010160909203514, "recall@20": 0.8763413387838528, "mrr@20": 0.6569120537783476, "ndcg@20": 0.7093493068523965, "recall@50": 0.9141543178334185, "mrr@50": 0.6581676417549543, "ndcg@50": 0.7169404190078201, "candidate_recall": 0.9141543178334185, "reranker_model": "BAAI/bge-reranker-v2-m3", "batch_size": 16, "max_length": 512, "cross_encoder_pairs": 97850, "rerank_time_sec": 5691.167162400002, "avg_rerank_latency_ms": 2908.107901073072, "median_rerank_latency_ms": 2911.901300001773, "p95_rerank_latency_ms": 2969.616920000408, "timing_scope": "cached candidates; pair construction + synchronized prediction + sorting; excludes disk/validation/checkpoint/model load and warmup"}
+[2026-11-30 05:18:15] Paired Top-10: {'gained_hits': 192, 'lost_hits': 69, 'unchanged': 1696, 'recall_delta': 0.06285130301481867, 'mrr_delta': 0.13893106552789647, 'ndcg_delta': 0.12161573196552233}
+[2026-11-30 05:18:15] Comparison graphs saved.
+[2026-11-30 05:18:15] EXPERIMENT 5 COMPLETE

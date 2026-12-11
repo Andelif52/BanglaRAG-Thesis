@@ -1,0 +1,135 @@
+[2026-12-11 23:46:35] Selected 100 questions, excluding all 20 pilot questions
+[2026-12-11 23:46:36] Validated bm25: 2,004 rows
+[2026-12-11 23:46:36] Validated mm50: 2,004 rows
+[2026-12-11 23:46:36] Validated bge50: 2,004 rows
+[2026-12-11 23:46:36] Validated e5: 2,004 rows
+[2026-12-11 23:46:36] Validated bge: 2,004 rows
+[2026-12-11 23:46:36] Validated rrfe5: 2,004 rows
+[2026-12-11 23:46:36] Validated rrfbge: 2,004 rows
+[2026-12-11 23:46:37] Validated bge100: 2,004 rows
+[2026-12-11 23:46:37] Validated exp10: 2,004 rows
+[2026-12-11 23:46:42] Verified corpus; extracted 917 unique passages
+[2026-12-11 23:46:42] Input validation passed: 1100 generation requests; top-3 context cap
+[2026-12-12 03:50:25] Selected 100 questions, excluding all 20 pilot questions
+[2026-12-12 03:50:25] Validated bm25: 2,004 rows
+[2026-12-12 03:50:26] Validated mm50: 2,004 rows
+[2026-12-12 03:50:26] Validated bge50: 2,004 rows
+[2026-12-12 03:50:26] Validated e5: 2,004 rows
+[2026-12-12 03:50:26] Validated bge: 2,004 rows
+[2026-12-12 03:50:26] Validated rrfe5: 2,004 rows
+[2026-12-12 03:50:26] Validated rrfbge: 2,004 rows
+[2026-12-12 03:50:26] Validated bge100: 2,004 rows
+[2026-12-12 03:50:26] Validated exp10: 2,004 rows
+[2026-12-12 03:50:32] Verified corpus; extracted 917 unique passages
+[2026-12-12 03:50:32] Input validation passed: 1100 generation requests; top-3 context cap
+[2026-12-12 03:50:58] 10/1100 complete; new requests 10; session elapsed 26.1s
+[2026-12-12 03:51:17] 20/1100 complete; new requests 20; session elapsed 45.5s
+[2026-12-12 03:51:36] 30/1100 complete; new requests 30; session elapsed 64.5s
+[2026-12-12 03:51:55] 40/1100 complete; new requests 40; session elapsed 82.8s
+[2026-12-12 03:52:12] 50/1100 complete; new requests 50; session elapsed 100.1s
+[2026-12-12 03:52:30] 60/1100 complete; new requests 60; session elapsed 118.5s
+[2026-12-12 03:52:50] 70/1100 complete; new requests 70; session elapsed 138.5s
+[2026-12-12 03:53:08] 80/1100 complete; new requests 80; session elapsed 155.9s
+[2026-12-12 03:53:24] 90/1100 complete; new requests 90; session elapsed 171.9s
+[2026-12-12 03:53:40] 100/1100 complete; new requests 100; session elapsed 188.6s
+[2026-12-12 03:53:56] 110/1100 complete; new requests 110; session elapsed 203.7s
+[2026-12-12 03:54:14] 120/1100 complete; new requests 120; session elapsed 222.2s
+[2026-12-12 03:54:34] 130/1100 complete; new requests 130; session elapsed 241.8s
+[2026-12-12 03:54:47] 140/1100 complete; new requests 140; session elapsed 255.4s
+[2026-12-12 03:55:05] 150/1100 complete; new requests 150; session elapsed 272.9s
+[2026-12-12 03:55:21] 160/1100 complete; new requests 160; session elapsed 289.4s
+[2026-12-12 03:55:42] 170/1100 complete; new requests 170; session elapsed 310.3s
+[2026-12-12 03:56:03] 180/1100 complete; new requests 180; session elapsed 331.1s
+[2026-12-12 03:56:21] 190/1100 complete; new requests 190; session elapsed 349.1s
+[2026-12-12 03:56:37] 200/1100 complete; new requests 200; session elapsed 365.1s
+[2026-12-12 03:56:56] 210/1100 complete; new requests 210; session elapsed 384.2s
+[2026-12-12 03:57:14] 220/1100 complete; new requests 220; session elapsed 402.3s
+[2026-12-12 03:57:33] 230/1100 complete; new requests 230; session elapsed 421.5s
+[2026-12-12 03:57:52] 240/1100 complete; new requests 240; session elapsed 439.9s
+[2026-12-12 03:58:11] 250/1100 complete; new requests 250; session elapsed 459.7s
+[2026-12-12 03:58:28] 260/1100 complete; new requests 260; session elapsed 476.3s
+[2026-12-12 03:58:48] 270/1100 complete; new requests 270; session elapsed 496.2s
+[2026-12-12 03:59:06] 280/1100 complete; new requests 280; session elapsed 514.6s
+[2026-12-12 03:59:21] 290/1100 complete; new requests 290; session elapsed 529.7s
+[2026-12-12 03:59:42] 300/1100 complete; new requests 300; session elapsed 550.0s
+[2026-12-12 04:00:05] 310/1100 complete; new requests 310; session elapsed 572.8s
+[2026-12-12 04:00:20] 320/1100 complete; new requests 320; session elapsed 588.4s
+[2026-12-12 04:00:41] 330/1100 complete; new requests 330; session elapsed 609.5s
+[2026-12-12 04:01:01] 340/1100 complete; new requests 340; session elapsed 629.5s
+[2026-12-12 04:01:19] 350/1100 complete; new requests 350; session elapsed 647.0s
+[2026-12-12 04:01:36] 360/1100 complete; new requests 360; session elapsed 664.0s
+[2026-12-12 04:01:54] 370/1100 complete; new requests 370; session elapsed 682.6s
+[2026-12-12 04:02:13] 380/1100 complete; new requests 380; session elapsed 700.7s
+[2026-12-12 04:02:28] 390/1100 complete; new requests 390; session elapsed 716.0s
+[2026-12-12 04:02:42] 400/1100 complete; new requests 400; session elapsed 730.4s
+[2026-12-12 04:03:02] 410/1100 complete; new requests 410; session elapsed 750.4s
+[2026-12-12 04:03:19] 420/1100 complete; new requests 420; session elapsed 767.6s
+[2026-12-12 04:03:40] 430/1100 complete; new requests 430; session elapsed 788.1s
+[2026-12-12 04:03:58] 440/1100 complete; new requests 440; session elapsed 806.1s
+[2026-12-12 04:04:14] 450/1100 complete; new requests 450; session elapsed 822.4s
+[2026-12-12 04:04:32] 460/1100 complete; new requests 460; session elapsed 840.7s
+[2026-12-12 04:04:50] 470/1100 complete; new requests 470; session elapsed 857.8s
+[2026-12-12 04:05:08] 480/1100 complete; new requests 480; session elapsed 875.8s
+[2026-12-12 04:05:29] 490/1100 complete; new requests 490; session elapsed 896.8s
+[2026-12-12 04:05:45] 500/1100 complete; new requests 500; session elapsed 913.6s
+[2026-12-12 04:06:03] 510/1100 complete; new requests 510; session elapsed 931.2s
+[2026-12-12 04:06:18] 520/1100 complete; new requests 520; session elapsed 946.2s
+[2026-12-12 04:06:35] 530/1100 complete; new requests 530; session elapsed 963.1s
+[2026-12-12 04:06:51] 540/1100 complete; new requests 540; session elapsed 978.9s
+[2026-12-12 04:07:14] 550/1100 complete; new requests 550; session elapsed 1002.0s
+[2026-12-12 04:07:32] 560/1100 complete; new requests 560; session elapsed 1019.8s
+[2026-12-12 04:07:50] 570/1100 complete; new requests 570; session elapsed 1038.4s
+[2026-12-12 04:08:06] 580/1100 complete; new requests 580; session elapsed 1054.1s
+[2026-12-12 04:08:24] 590/1100 complete; new requests 590; session elapsed 1072.5s
+[2026-12-12 04:08:42] 600/1100 complete; new requests 600; session elapsed 1090.3s
+[2026-12-12 04:09:02] 610/1100 complete; new requests 610; session elapsed 1110.4s
+[2026-12-12 04:09:19] 620/1100 complete; new requests 620; session elapsed 1127.5s
+[2026-12-12 04:09:35] 630/1100 complete; new requests 630; session elapsed 1143.5s
+[2026-12-12 04:09:52] 640/1100 complete; new requests 640; session elapsed 1160.6s
+[2026-12-12 04:10:08] 650/1100 complete; new requests 650; session elapsed 1175.7s
+[2026-12-12 04:10:21] 660/1100 complete; new requests 660; session elapsed 1189.6s
+[2026-12-12 04:10:43] 670/1100 complete; new requests 670; session elapsed 1210.8s
+[2026-12-12 04:10:57] 680/1100 complete; new requests 680; session elapsed 1225.5s
+[2026-12-12 04:11:14] 690/1100 complete; new requests 690; session elapsed 1242.0s
+[2026-12-12 04:11:30] 700/1100 complete; new requests 700; session elapsed 1258.6s
+[2026-12-12 04:11:45] 710/1100 complete; new requests 710; session elapsed 1273.0s
+[2026-12-12 04:12:02] 720/1100 complete; new requests 720; session elapsed 1289.9s
+[2026-12-12 04:12:19] 730/1100 complete; new requests 730; session elapsed 1307.4s
+[2026-12-12 04:12:38] 740/1100 complete; new requests 740; session elapsed 1326.7s
+[2026-12-12 04:12:56] 750/1100 complete; new requests 750; session elapsed 1343.9s
+[2026-12-12 04:13:14] 760/1100 complete; new requests 760; session elapsed 1362.2s
+[2026-12-12 04:13:29] 770/1100 complete; new requests 770; session elapsed 1377.3s
+[2026-12-12 04:13:45] 780/1100 complete; new requests 780; session elapsed 1393.7s
+[2026-12-12 04:14:06] 790/1100 complete; new requests 790; session elapsed 1414.3s
+[2026-12-12 04:14:22] 800/1100 complete; new requests 800; session elapsed 1430.2s
+[2026-12-12 04:14:40] 810/1100 complete; new requests 810; session elapsed 1448.1s
+[2026-12-12 04:14:58] 820/1100 complete; new requests 820; session elapsed 1466.6s
+[2026-12-12 04:15:18] 830/1100 complete; new requests 830; session elapsed 1486.2s
+[2026-12-12 04:15:37] 840/1100 complete; new requests 840; session elapsed 1504.7s
+[2026-12-12 04:15:51] 850/1100 complete; new requests 850; session elapsed 1519.2s
+[2026-12-12 04:16:06] 860/1100 complete; new requests 860; session elapsed 1534.1s
+[2026-12-12 04:16:23] 870/1100 complete; new requests 870; session elapsed 1551.1s
+[2026-12-12 04:16:41] 880/1100 complete; new requests 880; session elapsed 1569.6s
+[2026-12-12 04:16:57] 890/1100 complete; new requests 890; session elapsed 1584.8s
+[2026-12-12 04:17:18] 900/1100 complete; new requests 900; session elapsed 1606.0s
+[2026-12-12 04:17:34] 910/1100 complete; new requests 910; session elapsed 1622.2s
+[2026-12-12 04:17:50] 920/1100 complete; new requests 920; session elapsed 1638.7s
+[2026-12-12 04:18:11] 930/1100 complete; new requests 930; session elapsed 1659.5s
+[2026-12-12 04:18:25] 940/1100 complete; new requests 940; session elapsed 1673.4s
+[2026-12-12 04:18:43] 950/1100 complete; new requests 950; session elapsed 1691.3s
+[2026-12-12 04:19:00] 960/1100 complete; new requests 960; session elapsed 1707.9s
+[2026-12-12 04:19:15] 970/1100 complete; new requests 970; session elapsed 1723.5s
+[2026-12-12 04:19:31] 980/1100 complete; new requests 980; session elapsed 1738.7s
+[2026-12-12 04:19:49] 990/1100 complete; new requests 990; session elapsed 1757.7s
+[2026-12-12 04:20:07] 1000/1100 complete; new requests 1000; session elapsed 1774.8s
+[2026-12-12 04:20:22] 1010/1100 complete; new requests 1010; session elapsed 1790.6s
+[2026-12-12 04:20:41] 1020/1100 complete; new requests 1020; session elapsed 1809.6s
+[2026-12-12 04:20:58] 1030/1100 complete; new requests 1030; session elapsed 1826.6s
+[2026-12-12 04:21:17] 1040/1100 complete; new requests 1040; session elapsed 1845.4s
+[2026-12-12 04:21:35] 1050/1100 complete; new requests 1050; session elapsed 1862.8s
+[2026-12-12 04:21:48] 1060/1100 complete; new requests 1060; session elapsed 1875.9s
+[2026-12-12 04:22:06] 1070/1100 complete; new requests 1070; session elapsed 1894.4s
+[2026-12-12 04:22:24] 1080/1100 complete; new requests 1080; session elapsed 1912.3s
+[2026-12-12 04:22:45] 1090/1100 complete; new requests 1090; session elapsed 1933.2s
+[2026-12-12 04:23:02] 1100/1100 complete; new requests 1100; session elapsed 1949.8s
+[2026-12-12 04:23:02] EXPERIMENT 11 COMPLETE

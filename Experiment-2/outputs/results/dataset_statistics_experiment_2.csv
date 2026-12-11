@@ -1,0 +1,2 @@
+﻿total_chunks,total_qa_pairs,unique_docs,unique_qa_chunks,avg_chunk_words,median_chunk_words,min_chunk_words,max_chunk_words,avg_qa_per_relevant_chunk,max_qa_per_relevant_chunk,top_n_candidates_for_reranking
+481510,1957,181333,989,201.80367178251748,256.0,3,256,1.9787664307381194,12,50

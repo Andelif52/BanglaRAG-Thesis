@@ -1,0 +1,48 @@
+[2026-06-05 02:33:08] ================================================================================
+[2026-06-05 02:33:08] Starting Experiment 3 phase: bge
+[2026-06-05 02:33:08] Dense method: Dense_BGE_M3
+[2026-06-05 02:33:08] Hybrid method: Hybrid_RRF_BM25_BGE_M3
+[2026-06-05 02:33:08] Model: BAAI/bge-m3
+[2026-06-05 02:33:08] ================================================================================
+[2026-06-05 02:33:08] Python version: 2.5.1+cu121
+[2026-06-05 02:33:08] CUDA available: True
+[2026-06-05 02:33:08] CUDA device: NVIDIA GeForce RTX 3060
+[2026-06-05 02:33:08] Loading chunks from: C:\Thesis\Andelif\bnwiki_chunks.jsonl
+[2026-06-05 02:33:14] Loaded chunks: 481,510
+[2026-06-05 02:33:14] Loading QA pairs from: C:\Thesis\Andelif\qa_pairs_clean.json
+[2026-06-05 02:33:14] Loaded QA pairs: 1,957
+[2026-06-05 02:33:14] All QA gold chunk IDs exist in the corpus.
+[2026-06-05 02:33:14] Trying to load BM25 top candidates from JSONL cache: C:\Thesis\Andelif\Experiment-2\outputs\cache\bm25_top50_candidates.jsonl
+[2026-06-05 02:33:14] Loaded BM25 candidates from JSONL for 1,957 queries.
+[2026-06-05 02:33:14] Loading sentence-transformer model on device: cuda
+[2026-06-05 02:33:22] No existing corpus embeddings found.
+[2026-06-05 02:33:22] Encoding full corpus. This may take a long time.
+[2026-06-05 09:32:46] Corpus encoding finished in 25164.20 seconds.
+[2026-06-05 09:32:46] Embedding shape: (481510, 1024)
+[2026-06-05 09:32:48] Saved corpus embeddings: outputs\embeddings\corpus_embeddings_bge.npy
+[2026-06-05 09:32:48] Saved corpus chunk ids: outputs\embeddings\corpus_chunk_ids_bge.json
+[2026-06-05 09:32:48] Building FAISS IndexFlatIP index.
+[2026-06-05 09:32:49] FAISS index built in 0.36 seconds.
+[2026-06-05 09:32:49] Saved FAISS index: outputs\indexes\faiss_index_bge.index
+[2026-06-05 09:32:57] Query encoding time: 7.92 seconds.
+[2026-06-05 09:32:57] Average query encoding latency: 4.05 ms/query.
+[2026-06-05 09:32:57] Running dense FAISS search top-50.
+[2026-06-05 09:33:01] Dense search time: 3.80 seconds.
+[2026-06-05 09:33:01] Average dense search latency: 1.94 ms/query.
+[2026-06-05 09:33:01] Running RRF hybrid fusion.
+[2026-06-05 09:33:01] RRF fusion time: 0.06 seconds.
+[2026-06-05 09:33:01] Average RRF fusion latency: 0.0306 ms/query.
+[2026-06-05 09:33:01] Saved phase summary: outputs\results\retrieval_summary_experiment_3_bge.csv
+[2026-06-05 09:33:01] Saved dense detailed results: outputs\results\detailed_query_results_Dense_BGE_M3.csv
+[2026-06-05 09:33:01] Saved hybrid detailed results: outputs\results\detailed_query_results_Hybrid_RRF_BM25_BGE_M3.csv
+[2026-06-05 09:33:02] Saved graph: outputs\graphs\experiment_3_bge_recall_at_k.png
+[2026-06-05 09:33:02] Saved graph: outputs\graphs\experiment_3_bge_mrr_at_k.png
+[2026-06-05 09:33:02] Saved graph: outputs\graphs\experiment_3_bge_ndcg_at_k.png
+[2026-06-05 09:33:02] ================================================================================
+[2026-06-05 09:33:02] Experiment 3 phase bge finished.
+[2026-06-05 09:33:02] Total phase time: 25194.16 seconds.
+[2026-06-05 09:33:02] ================================================================================
+[2026-06-05 09:33:04] Saved combined Experiment 3 summary: outputs\results\retrieval_summary_experiment_3_combined.csv
+[2026-06-05 09:33:04] Saved graph: outputs\graphs\experiment_3_combined_recall_at_k.png
+[2026-06-05 09:33:04] Saved graph: outputs\graphs\experiment_3_combined_mrr_at_k.png
+[2026-06-05 09:33:04] Saved graph: outputs\graphs\experiment_3_combined_ndcg_at_k.png

@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE",
+  "num_queries": 2004,
+  "methods": [
+    "BM25_Top50_candidate_order",
+    "BM25_Top50_plus_mMARCO_MiniLM",
+    "BM25_Top50_plus_BGE_M3"
+  ],
+  "cross_encoder_pairs_per_model": 100200,
+  "total_cross_encoder_pairs": 200400,
+  "rerank_time_sec_by_method": {
+    "BM25_Top50_plus_mMARCO_MiniLM": 922.8944923000236,
+    "BM25_Top50_plus_BGE_M3": 12530.021482100014
+  },
+  "summary_sha256": "28cf26f7669667abbef6e9b79738a769c3fc6f89d7e025a5ae8697c63951bb68",
+  "detailed_sha256": {
+    "BM25_Top50_candidate_order": "0f075672e5ad83587c366938f75de9260362d86313664e014132cadee123b26c",
+    "BM25_Top50_plus_mMARCO_MiniLM": "5c12ffdd7b50ca82fcc91f3242c22935eeb06a6f45e02bc64c37c1b7cec6ce4c",
+    "BM25_Top50_plus_BGE_M3": "1f8cc52be67ad41e2f86b00f6e3994a7564914878f8720a5d456a347906dd2c7"
+  },
+  "wall_time_sec_this_run": 13503.2912952
+}

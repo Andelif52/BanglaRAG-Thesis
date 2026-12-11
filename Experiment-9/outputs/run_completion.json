@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "num_queries": 2004,
+  "cross_encoder_pairs": 200400,
+  "candidate_cache_sha256": "9ec8638b2029dee0266cd0c3f7784d32f9f83e845650b449f400129e38c0b385",
+  "rerank_time_sec": 11649.873769300002,
+  "summary_sha256": "9f1d3f715a3e43e0c2337433023698b05724e6dbcf9f564d927a6b4736b83c50",
+  "detailed_sha256": {
+    "BM25_Top200_candidate_order": "882724ea8d616298fb6dd5a5550bba490a57b033cd316f5754756963b6ee81ea",
+    "BM25_Top100_candidate_order": "a2c681e00028f56bb48758b1559f0eca7737d40dae31c296174fb9a0321cc874",
+    "BM25_Top100_plus_BGE_M3": "c9166697c2ccd7694b379d7a87ef037865986c014d004edda9694f3800286a1c"
+  },
+  "wall_time_sec_this_run": 11702.8217956
+}

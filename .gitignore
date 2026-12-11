@@ -1,27 +1,106 @@
-# Virtual environment
+# Bangla RAG thesis: allowlist for new files in the full Andelif workspace.
+# Already tracked files are NOT removed by these rules.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE*
+!/requirements*.txt
+!/*.py
+!/qa_pairs_clean.json
+!/qa_pairs_multi_gold.json
+!/Experiment-*/
+!/Generator/
+!/Final_Thesis_Graphs/
+
+# Retrieval experiments: source scripts and selected lightweight results.
+/Experiment-*/**
+!/Experiment-*/**/
+!/Experiment-*/*.py
+!/Experiment-*/outputs/**/retrieval_summary*.csv
+!/Experiment-*/outputs/**/detailed_query_results*.csv
+!/Experiment-*/outputs/**/comparison_summary*.csv
+!/Experiment-*/outputs/**/paired_comparison*.csv
+!/Experiment-*/outputs/**/paired_comparison*.json
+!/Experiment-*/outputs/**/dataset_statistics*.csv
+!/Experiment-*/outputs/**/candidate_depth_analysis*.csv
+!/Experiment-*/outputs/**/cache_validation.json
+!/Experiment-*/outputs/**/run_manifest.json
+!/Experiment-*/outputs/**/run_completion.json
+!/Experiment-*/outputs/**/experiment*_log.txt
+!/Experiment-*/outputs/**/*.png
+!/Experiment-*/outputs/**/*.svg
+# Experiment 1's historical results mix retained and excluded configurations.
+/Experiment-1/outputs/
+
+# Final application and the two generation evaluations.
+/Generator/**
+!/Generator/bangla_rag_backend_v3.py
+!/Generator/bangla_rag_app_v3.py
+!/Generator/evaluate_generators.py
+!/Generator/evaluate_end_to_end.py
+!/Generator/streamlit_existing_constraints.txt
+!/Generator/pilot_outputs/
+!/Generator/pilot_outputs/generator_answers.csv
+!/Generator/pilot_outputs/generator_summary.csv
+!/Generator/pilot_outputs/generator_pilot_log.txt
+!/Generator/pilot_outputs/selected_questions.json
+!/Generator/pilot_outputs/run_manifest.json
+!/Generator/pilot_outputs/run_completion.json
+!/Generator/end_to_end_outputs/
+!/Generator/end_to_end_outputs/generation_answers.csv
+!/Generator/end_to_end_outputs/generation_summary.csv
+!/Generator/end_to_end_outputs/evaluation_log.txt
+!/Generator/end_to_end_outputs/evaluation_plan.json
+!/Generator/end_to_end_outputs/run_manifest.json
+!/Generator/end_to_end_outputs/run_completion.json
+
+# Consolidated final figures, reproducible plotting code and chart data.
+!/Final_Thesis_Graphs/**
+
+# Safety exclusions, applied after all allow rules.
 venv-py311/
 venv/
-
-# Python caches
+.venv/
 __pycache__/
-*.pyc
-
-# Python installer
+*.py[cod]
 Python-3.11.15/
-
-# Raw datasets
-bnwiki-latest-pages-articles.xml
-bnwiki_clean.jsonl
-bnwiki_cleaned.jsonl
-bnwiki_chunks.jsonl
-
-# FAISS / embeddings
+.cache/
+cache/
+caches/
+indexes/
+embeddings/
+models/
+checkpoints/
+checkpoint/
+streamlit_outputs/
+MiniLM-Diagnostics/
+bnwiki*.xml
+bnwiki*.jsonl
 *.index
+*.faiss
 *.npy
+*.npz
 *.pkl
-
-# ZIP files
+*.pickle
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.onnx
 *.zip
+*.7z
+*.tar
+*.gz
+*.tmp
+*_partial.csv
+.env
+.env.*
+secrets.toml
+*.pem
+*.key
 
-# Generated outputs
-outputs/
+# Superseded comparison graphs
+/Experiment-2/outputs/figures/combined_exp1_exp2_*.png
+/Experiment-4/outputs/experiment_4B_bm25_top100_bge_m3/graphs/exp3_recall_at_k_comparison.png
+/staged_files.txt

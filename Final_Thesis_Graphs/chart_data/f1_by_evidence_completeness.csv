@@ -1,0 +1,5 @@
+question_type,complete_evidence,size,mean
+alternative_evidence,0,94,0.28272780492518657
+alternative_evidence,1,356,0.4259020566345539
+complementary_evidence,0,256,0.6014515776971683
+complementary_evidence,1,194,0.7007414113315673

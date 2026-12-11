@@ -1,0 +1,48 @@
+[2026-06-04 16:05:15] ================================================================================
+[2026-06-04 16:05:15] Starting Experiment 3 phase: e5
+[2026-06-04 16:05:15] Dense method: Dense_multilingual_E5_base
+[2026-06-04 16:05:15] Hybrid method: Hybrid_RRF_BM25_E5_base
+[2026-06-04 16:05:15] Model: intfloat/multilingual-e5-base
+[2026-06-04 16:05:15] ================================================================================
+[2026-06-04 16:05:15] Python version: 2.5.1+cu121
+[2026-06-04 16:05:15] CUDA available: True
+[2026-06-04 16:05:15] CUDA device: NVIDIA GeForce RTX 3060
+[2026-06-04 16:05:15] Loading chunks from: C:\Thesis\Andelif\bnwiki_chunks.jsonl
+[2026-06-04 16:05:21] Loaded chunks: 481,510
+[2026-06-04 16:05:21] Loading QA pairs from: C:\Thesis\Andelif\qa_pairs_clean.json
+[2026-06-04 16:05:21] Loaded QA pairs: 1,957
+[2026-06-04 16:05:21] All QA gold chunk IDs exist in the corpus.
+[2026-06-04 16:05:21] Trying to load BM25 top candidates from JSONL cache: C:\Thesis\Andelif\Experiment-2\outputs\cache\bm25_top50_candidates.jsonl
+[2026-06-04 16:05:21] Loaded BM25 candidates from JSONL for 1,957 queries.
+[2026-06-04 16:05:21] Loading sentence-transformer model on device: cuda
+[2026-06-04 16:05:27] No existing corpus embeddings found.
+[2026-06-04 16:05:27] Encoding full corpus. This may take a long time.
+[2026-06-04 18:19:58] Corpus encoding finished in 8070.08 seconds.
+[2026-06-04 18:19:58] Embedding shape: (481510, 768)
+[2026-06-04 18:19:59] Saved corpus embeddings: outputs\embeddings\corpus_embeddings_e5.npy
+[2026-06-04 18:19:59] Saved corpus chunk ids: outputs\embeddings\corpus_chunk_ids_e5.json
+[2026-06-04 18:20:02] Building FAISS IndexFlatIP index.
+[2026-06-04 18:20:03] FAISS index built in 0.23 seconds.
+[2026-06-04 18:20:03] Saved FAISS index: outputs\indexes\faiss_index_e5.index
+[2026-06-04 18:20:06] Query encoding time: 2.95 seconds.
+[2026-06-04 18:20:06] Average query encoding latency: 1.51 ms/query.
+[2026-06-04 18:20:06] Running dense FAISS search top-50.
+[2026-06-04 18:20:09] Dense search time: 2.70 seconds.
+[2026-06-04 18:20:09] Average dense search latency: 1.38 ms/query.
+[2026-06-04 18:20:09] Running RRF hybrid fusion.
+[2026-06-04 18:20:09] RRF fusion time: 0.07 seconds.
+[2026-06-04 18:20:09] Average RRF fusion latency: 0.0361 ms/query.
+[2026-06-04 18:20:09] Saved phase summary: outputs\results\retrieval_summary_experiment_3_e5.csv
+[2026-06-04 18:20:09] Saved dense detailed results: outputs\results\detailed_query_results_Dense_multilingual_E5_base.csv
+[2026-06-04 18:20:09] Saved hybrid detailed results: outputs\results\detailed_query_results_Hybrid_RRF_BM25_E5_base.csv
+[2026-06-04 18:20:10] Saved graph: outputs\graphs\experiment_3_e5_recall_at_k.png
+[2026-06-04 18:20:10] Saved graph: outputs\graphs\experiment_3_e5_mrr_at_k.png
+[2026-06-04 18:20:10] Saved graph: outputs\graphs\experiment_3_e5_ndcg_at_k.png
+[2026-06-04 18:20:10] ================================================================================
+[2026-06-04 18:20:10] Experiment 3 phase e5 finished.
+[2026-06-04 18:20:10] Total phase time: 8095.20 seconds.
+[2026-06-04 18:20:10] ================================================================================
+[2026-06-04 18:20:13] Saved combined Experiment 3 summary: outputs\results\retrieval_summary_experiment_3_combined.csv
+[2026-06-04 18:20:14] Saved graph: outputs\graphs\experiment_3_combined_recall_at_k.png
+[2026-06-04 18:20:14] Saved graph: outputs\graphs\experiment_3_combined_mrr_at_k.png
+[2026-06-04 18:20:14] Saved graph: outputs\graphs\experiment_3_combined_ndcg_at_k.png

@@ -1,0 +1,27 @@
+[2026-06-04 20:28:40] ================================================================================
+[2026-06-04 20:28:40] Starting Experiment 4B: BM25 Top-100 + BGE-M3 Reranking
+[2026-06-04 20:28:40] ================================================================================
+[2026-06-04 20:28:40] Torch version: 2.5.1+cu121
+[2026-06-04 20:28:40] CUDA available: True
+[2026-06-04 20:28:40] CUDA device: NVIDIA GeForce RTX 3060
+[2026-06-04 20:28:40] Loading chunks from: C:\Thesis\Andelif\bnwiki_chunks.jsonl
+[2026-06-04 20:28:47] Loaded chunks: 481,510
+[2026-06-04 20:28:47] Loading QA pairs from: C:\Thesis\Andelif\qa_pairs_clean.json
+[2026-06-04 20:28:47] Loaded QA pairs: 1,957
+[2026-06-04 20:28:47] All QA gold chunk IDs exist in the corpus.
+[2026-06-04 20:28:47] Loading BM25 Top-100 candidates from: C:\Thesis\Andelif\Experiment-4\outputs\cache\bm25_top200_candidates_experiment_4A.jsonl
+[2026-06-04 20:28:47] Loaded BM25 Top-100 candidates for 1,957 queries.
+[2026-06-04 20:28:47] Loading CrossEncoder on device: cuda
+[2026-06-04 20:28:53] ================================================================================
+[2026-06-04 20:28:53] Running BM25_Top100_plus_BGE_M3
+[2026-06-04 20:28:53] Reranker model: BAAI/bge-reranker-v2-m3
+[2026-06-04 20:28:53] Candidate top-N: 100
+[2026-06-04 20:28:53] ================================================================================
+[2026-06-04 23:34:49] Reranking finished in 11156.26 seconds.
+[2026-06-04 23:34:49] Average rerank latency: 5700.70 ms/query.
+[2026-06-04 23:34:49] Saved summary: outputs\experiment_4B_bm25_top100_bge_m3\results\retrieval_summary_experiment_4B_bm25_top100_bge_m3.csv
+[2026-06-04 23:34:50] Saved detailed results: outputs\experiment_4B_bm25_top100_bge_m3\results\detailed_query_results_experiment_4B_bm25_top100_bge_m3.csv
+[2026-06-04 23:34:50] ================================================================================
+[2026-06-04 23:34:50] Experiment 4B finished.
+[2026-06-04 23:34:50] Total experiment time: 11169.90 seconds.
+[2026-06-04 23:34:50] ================================================================================

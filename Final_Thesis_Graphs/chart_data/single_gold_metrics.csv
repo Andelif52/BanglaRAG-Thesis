@@ -1,0 +1,10 @@
+condition,label,num_queries,source,recall@1,recall@5,recall@10,recall@50,mrr@10,ndcg@10
+bm25,BM25,1957,"retrieval_summary.csv; Recall@50 from report Table 4.4, printed p.37",0.3668880940214614,0.5907000510986203,0.6571282575370465,0.7701,0.4634890219075196,0.5103025988086508
+mm50,BM25-50 + mMARCO,1957,"4940_Report.pdf, Table 4.3, printed p.34",0.3991,0.6219,0.6801,0.7701,0.4963,0.541
+bge50,BM25-50 + BGE rerank,1957,"4940_Report.pdf, Table 4.3, printed p.34",0.5089,0.7036,0.7287,0.7701,0.592,0.6259
+e5,Dense E5,1957,"4940_Report.pdf, Table 4.6, printed p.39",0.2816,0.5462,0.6505,0.8043,0.3993,0.4595
+bge,Dense BGE-M3,1957,"4940_Report.pdf, Table 4.6, printed p.39",0.3168,0.5922,0.6898,0.8462,0.4332,0.4947
+rrfe5,RRF BM25 + E5,1957,"4940_Report.pdf, Table 4.6, printed p.39",0.3914,0.6597,0.768,0.8922,0.5076,0.5698
+rrfbge,RRF BM25 + BGE-M3,1957,"4940_Report.pdf, Table 4.6, printed p.39",0.3914,0.6806,0.7808,0.9142,0.5157,0.5794
+bge100,BM25-100 + BGE rerank,1957,"4940_Report.pdf, Table 4.5, printed p.37",0.5233,0.7353,0.7655,0.8074,0.6135,0.6511
+exp10,RRF + BGE rerank,1957,retrieval_summary_experiment_5.csv,0.5467552376085846,0.7945835462442514,0.8436382217680123,0.9141543178334184,0.6545915760274471,0.7010160909203514

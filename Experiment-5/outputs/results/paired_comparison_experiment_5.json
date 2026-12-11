@@ -1,0 +1,50 @@
+{
+  "1": {
+    "gained_hits": 425,
+    "lost_hits": 121,
+    "unchanged": 1411,
+    "recall_delta": 0.1553398058252427,
+    "mrr_delta": 0.1553398058252427,
+    "ndcg_delta": 0.1553398058252427
+  },
+  "3": {
+    "gained_hits": 375,
+    "lost_hits": 90,
+    "unchanged": 1492,
+    "recall_delta": 0.14563106796116498,
+    "mrr_delta": 0.15304036791006548,
+    "ndcg_delta": 0.15122137316775208
+  },
+  "5": {
+    "gained_hits": 304,
+    "lost_hits": 81,
+    "unchanged": 1572,
+    "recall_delta": 0.11394992335206955,
+    "mrr_delta": 0.14570771589166964,
+    "ndcg_delta": 0.1380920934890313
+  },
+  "10": {
+    "gained_hits": 192,
+    "lost_hits": 69,
+    "unchanged": 1696,
+    "recall_delta": 0.06285130301481867,
+    "mrr_delta": 0.13893106552789647,
+    "ndcg_delta": 0.12161573196552233
+  },
+  "20": {
+    "gained_hits": 82,
+    "lost_hits": 56,
+    "unchanged": 1819,
+    "recall_delta": 0.013285641287685168,
+    "mrr_delta": 0.13542838358272158,
+    "ndcg_delta": 0.10900850775409232
+  },
+  "50": {
+    "gained_hits": 0,
+    "lost_hits": 0,
+    "unchanged": 1957,
+    "recall_delta": 0.0,
+    "mrr_delta": 0.13494227790959068,
+    "ndcg_delta": 0.1062684620950588
+  }
+}

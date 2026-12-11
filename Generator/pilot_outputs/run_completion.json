@@ -1,0 +1,12 @@
+{
+  "answers": 80,
+  "completed": "2026-12-11 02:23:32",
+  "files": {
+    "generator_answers.csv": "5645d2e45a36f2cf239c4c39b0a9eb82065c21b86ff0d04b9e4e5a0c5897d341",
+    "generator_summary.csv": "f33f499f80b31f521490f330eb1ce0c1bea3bcecc1d219ecdfc7e0b846f76af3",
+    "human_review.csv": "8b918795c651b388ab0eb3bd94fe8325d47b52ed1496841f2fd17539fed65fe4",
+    "review_key.csv": "871af2a0ff86520fd369d99f4a01e03f8100a3212b67d87f963cd2a44aa07042",
+    "selected_questions.json": "bc5666a71be98cf6072745335490302f798ffd741ff960e8fefc6372383857d7",
+    "run_manifest.json": "09c0dccec7a1e8687906fc9954cc8ef84bcaa3b5d51b38fbe7634818350dd372"
+  }
+}

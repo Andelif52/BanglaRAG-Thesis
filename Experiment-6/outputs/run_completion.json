@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "num_queries": 2004,
+  "candidate_cache_sha256": "9ec8638b2029dee0266cd0c3f7784d32f9f83e845650b449f400129e38c0b385",
+  "total_retrieval_time_sec": 5226.443247699957,
+  "index_load_sec_this_run": 13.730132600001525,
+  "wall_time_sec_this_run": 5275.9164542
+}

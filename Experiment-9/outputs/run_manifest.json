@@ -1,0 +1,51 @@
+{
+  "experiment": 9,
+  "dataset_sha256": "45129c33e316485eb5c4e21aad93acc74e0009af6780c32bab9e1bc56dfbb9b2",
+  "corpus_sha256": "6cffb9f20d82b487e53b14ac28f5bfe0ca342d137bcd02f0331af09efbc7c74a",
+  "candidate_cache_sha256": "9ec8638b2029dee0266cd0c3f7784d32f9f83e845650b449f400129e38c0b385",
+  "source_exp6_manifest_sha256": "67eb075d4db33823486d9804579c5ec170e80968474c7c0d4428d76ece6b1a97",
+  "source_exp6_completion_sha256": "fcc2dc37213b06ea0845d67114ce267fc5a679bbe1be0aebd824686cd73ae8c8",
+  "script_sha256": "b9ba5b3d48e304499bb45b060cd30867fb3834cc0bada9795d9168a9fe9fd7d0",
+  "qa_count": 2004,
+  "corpus_count": 481510,
+  "depths": [
+    50,
+    100,
+    200
+  ],
+  "candidate_top_n": 100,
+  "model": "BAAI/bge-reranker-v2-m3",
+  "model_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "max_length": 512,
+  "batch_size": 16,
+  "dtype": "float32",
+  "device": "NVIDIA GeForce RTX 3060",
+  "python": "3.11.9",
+  "torch": "2.5.1+cu121",
+  "numpy": "2.4.6",
+  "transformers": "4.44.2",
+  "sentence_transformers": "5.5.1",
+  "huggingface_hub": "0.36.2",
+  "ks": [
+    1,
+    3,
+    5,
+    10,
+    20,
+    50,
+    100,
+    200
+  ],
+  "metrics": [
+    "hit",
+    "recall",
+    "precision",
+    "mrr",
+    "ndcg",
+    "evidence_coverage",
+    "complete_evidence"
+  ],
+  "activation": "Sigmoid",
+  "scoring": "Original Exp4B CrossEncoder.predict default activation and descending NumPy argsort; fixed Exp6 BM25 prefix",
+  "timing_scope": "CUDA-synchronized prediction only; excludes pair assembly, sorting, validation, warmup, model load, checkpoint; historical BM25 Top-200"
+}

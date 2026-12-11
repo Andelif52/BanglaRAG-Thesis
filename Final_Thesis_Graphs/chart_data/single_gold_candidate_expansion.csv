@@ -1,0 +1,4 @@
+candidate_pool_size,candidate_recall,source
+50,0.7701,4940_Report.pdf Table 4.4 (printed p.37)
+100,0.8155,4940_Report.pdf Table 4.4 (printed p.37)
+200,0.8447,4940_Report.pdf Table 4.4 (printed p.37)

@@ -1,0 +1,93 @@
+[2026-06-04 01:11:59] ============================================================
+[2026-06-04 01:11:59] Starting Experiment 2: BM25 Top-50 Retrieval + Reranking
+[2026-06-04 01:11:59] ============================================================
+[2026-06-04 01:11:59] Python version: 3.11.9
+[2026-06-04 01:11:59] Platform: Windows-10-10.0.26200-SP0
+[2026-06-04 01:11:59] Torch version: 2.5.1+cu121
+[2026-06-04 01:11:59] CUDA available: True
+[2026-06-04 01:11:59] CUDA device: NVIDIA GeForce RTX 3060
+[2026-06-04 01:11:59] Chunks path: C:\Thesis\Andelif\bnwiki_chunks.jsonl
+[2026-06-04 01:11:59] QA path: C:\Thesis\Andelif\qa_pairs_clean.json
+[2026-06-04 01:11:59] Loading chunks...
+[2026-06-04 01:12:05] Loading QA pairs...
+[2026-06-04 01:12:05] Total chunks: 481,510
+[2026-06-04 01:12:05] Total QA pairs: 1,957
+[2026-06-04 01:12:05] All QA gold chunk IDs exist in the corpus.
+[2026-06-04 01:12:08] Dataset statistics saved: {'total_chunks': 481510, 'total_qa_pairs': 1957, 'unique_docs': 181333, 'unique_qa_chunks': 989, 'avg_chunk_words': 201.80367178251748, 'median_chunk_words': 256.0, 'min_chunk_words': 3, 'max_chunk_words': 256, 'avg_qa_per_relevant_chunk': 1.9787664307381194, 'max_qa_per_relevant_chunk': 12, 'top_n_candidates_for_reranking': 50}
+[2026-06-04 01:12:08] Loading BM25 cache from Experiment-1: ..\Experiment-1\outputs\indexes\bm25.pkl
+[2026-06-04 01:12:56] BM25 status: loaded_experiment_1_cache
+[2026-06-04 01:12:56] BM25 build time in this experiment: 0.00 seconds
+[2026-06-04 01:12:56] Generating BM25 top-50 candidates for all queries...
+[2026-06-04 02:20:11] BM25 candidate cache saved to outputs\cache\bm25_top50_candidates.jsonl
+[2026-06-04 02:20:11] Evaluating BM25 Top-50 candidate order as baseline for Experiment-2...
+[2026-06-04 02:20:11] Loading reranker model: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+[2026-06-04 02:20:11] Using device: cuda
+[2026-06-04 02:20:24] ERROR while running BM25_Top50_plus_mMARCO_MiniLM: ModuleNotFoundError("Could not import module 'XLMRobertaForSequenceClassification'. Are this object's requirements defined correctly?")
+[2026-06-04 02:20:24] The script will continue with any completed results.
+[2026-06-04 02:20:24] Loading reranker model: BAAI/bge-reranker-v2-m3
+[2026-06-04 02:20:24] Using device: cuda
+[2026-06-04 02:20:31] ERROR while running BM25_Top50_plus_BGE_M3: ModuleNotFoundError("Could not import module 'XLMRobertaForSequenceClassification'. Are this object's requirements defined correctly?")
+[2026-06-04 02:20:31] The script will continue with any completed results.
+[2026-06-04 02:20:31] Final Experiment-2 summary saved to outputs\results\retrieval_summary_experiment_2.csv
+[2026-06-04 02:20:31] Generating graphs...
+[2026-06-04 02:20:34] Combined Experiment-1 and Experiment-2 comparison saved.
+[2026-06-04 02:20:34] Experiment 2 finished in 4115.20 seconds.
+[2026-06-04 02:45:54] ============================================================
+[2026-06-04 02:45:54] Starting Experiment 2: BM25 Top-50 Retrieval + Reranking
+[2026-06-04 02:45:54] ============================================================
+[2026-06-04 02:45:54] Python version: 3.11.9
+[2026-06-04 02:45:54] Platform: Windows-10-10.0.26200-SP0
+[2026-06-04 02:45:54] Torch version: 2.5.1+cu121
+[2026-06-04 02:45:54] CUDA available: True
+[2026-06-04 02:45:54] CUDA device: NVIDIA GeForce RTX 3060
+[2026-06-04 02:45:54] Chunks path: C:\Thesis\Andelif\bnwiki_chunks.jsonl
+[2026-06-04 02:45:54] QA path: C:\Thesis\Andelif\qa_pairs_clean.json
+[2026-06-04 02:45:54] Loading chunks...
+[2026-06-04 02:46:00] Loading QA pairs...
+[2026-06-04 02:46:00] Total chunks: 481,510
+[2026-06-04 02:46:00] Total QA pairs: 1,957
+[2026-06-04 02:46:00] All QA gold chunk IDs exist in the corpus.
+[2026-06-04 02:46:05] Dataset statistics saved: {'total_chunks': 481510, 'total_qa_pairs': 1957, 'unique_docs': 181333, 'unique_qa_chunks': 989, 'avg_chunk_words': 201.80367178251748, 'median_chunk_words': 256.0, 'min_chunk_words': 3, 'max_chunk_words': 256, 'avg_qa_per_relevant_chunk': 1.9787664307381194, 'max_qa_per_relevant_chunk': 12, 'top_n_candidates_for_reranking': 50}
+[2026-06-04 02:46:05] Loading local BM25 cache from outputs\indexes\bm25.pkl
+[2026-06-04 02:46:22] BM25 status: loaded_local_cache
+[2026-06-04 02:46:22] BM25 build time in this experiment: 0.00 seconds
+[2026-06-04 02:46:22] Found BM25 candidate cache: outputs\cache\bm25_top50_candidates.jsonl
+[2026-06-04 02:46:22] Using cached BM25 top-50 candidates for 1957 queries.
+[2026-06-04 02:46:22] Evaluating BM25 Top-50 candidate order as baseline for Experiment-2...
+[2026-06-04 02:46:22] Loading reranker model: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+[2026-06-04 02:46:22] Using device: cuda
+[2026-06-04 02:47:04] Evaluating BM25_Top50_plus_mMARCO_MiniLM with batch_size=16
+[2026-06-04 03:02:33] Final Experiment-2 summary saved to outputs\results\retrieval_summary_experiment_2.csv
+[2026-06-04 03:02:33] Generating graphs...
+[2026-06-04 03:02:36] Combined Experiment-1 and Experiment-2 comparison saved.
+[2026-06-04 03:02:36] Experiment 2 finished in 1002.14 seconds.
+[2026-06-04 03:13:07] ============================================================
+[2026-06-04 03:13:07] Starting Experiment 2: BM25 Top-50 Retrieval + Reranking
+[2026-06-04 03:13:07] ============================================================
+[2026-06-04 03:13:07] Python version: 3.11.9
+[2026-06-04 03:13:07] Platform: Windows-10-10.0.26200-SP0
+[2026-06-04 03:13:07] Torch version: 2.5.1+cu121
+[2026-06-04 03:13:07] CUDA available: True
+[2026-06-04 03:13:07] CUDA device: NVIDIA GeForce RTX 3060
+[2026-06-04 03:13:07] Chunks path: C:\Thesis\Andelif\bnwiki_chunks.jsonl
+[2026-06-04 03:13:07] QA path: C:\Thesis\Andelif\qa_pairs_clean.json
+[2026-06-04 03:13:07] Loading chunks...
+[2026-06-04 03:13:13] Loading QA pairs...
+[2026-06-04 03:13:13] Total chunks: 481,510
+[2026-06-04 03:13:13] Total QA pairs: 1,957
+[2026-06-04 03:13:14] All QA gold chunk IDs exist in the corpus.
+[2026-06-04 03:13:18] Dataset statistics saved: {'total_chunks': 481510, 'total_qa_pairs': 1957, 'unique_docs': 181333, 'unique_qa_chunks': 989, 'avg_chunk_words': 201.80367178251748, 'median_chunk_words': 256.0, 'min_chunk_words': 3, 'max_chunk_words': 256, 'avg_qa_per_relevant_chunk': 1.9787664307381194, 'max_qa_per_relevant_chunk': 12, 'top_n_candidates_for_reranking': 50}
+[2026-06-04 03:13:18] Loading local BM25 cache from outputs\indexes\bm25.pkl
+[2026-06-04 03:13:35] BM25 status: loaded_local_cache
+[2026-06-04 03:13:35] BM25 build time in this experiment: 0.00 seconds
+[2026-06-04 03:13:35] Found BM25 candidate cache: outputs\cache\bm25_top50_candidates.jsonl
+[2026-06-04 03:13:35] Using cached BM25 top-50 candidates for 1957 queries.
+[2026-06-04 03:13:35] Evaluating BM25 Top-50 candidate order as baseline for Experiment-2...
+[2026-06-04 03:13:36] Found existing detailed results for BM25_Top50_plus_mMARCO_MiniLM. Loading instead of rerunning.
+[2026-06-04 03:13:36] Loading reranker model: BAAI/bge-reranker-v2-m3
+[2026-06-04 03:13:36] Using device: cuda
+[2026-06-04 03:16:10] Evaluating BM25_Top50_plus_BGE_M3 with batch_size=16
+[2026-06-04 04:53:54] Final Experiment-2 summary saved to outputs\results\retrieval_summary_experiment_2.csv
+[2026-06-04 04:53:54] Generating graphs...
+[2026-06-04 04:53:57] Combined Experiment-1 and Experiment-2 comparison saved.
+[2026-06-04 04:53:57] Experiment 2 finished in 6049.47 seconds.

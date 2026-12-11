@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "expected": 1100,
+  "completed": 1100,
+  "empty_answers": 0,
+  "length_stops": 40,
+  "possible_context_limit": 0,
+  "scope": "Frozen retrieval rankings, fresh generation; no online retrieval latency measured"
+}

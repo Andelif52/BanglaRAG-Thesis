@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "qa": "15c36c184624162c4be9366154b7d80267e1b468d6a55dbaaa914ccf65626a95",
+    "bm50": "6c139f03696ced122cc87ed30bce63e7a3e7b640cd3c3e45230408963066cb54",
+    "bm200": "b22a31c5b6c6bdbfdae5d8b970ef97b2a90c8f2bd3549c837b4bd6fb938d7326",
+    "dense": "fc500b82280878eb3b4ea7b10dd53b887424d5326d88eb699a0438bae7e8a46c",
+    "hybrid": "17437aaaa35d3fc1c89dccc276409f968cddfa40b7fdbee242dd1128fa232db4",
+    "rerank100": "e4fb87e1d41db1088e4579c6d4aee29a7816000f7f9f299570e4797722f3bb69",
+    "rerank50": "96a8220834d131b599cbc3c30542e64f2d2c633f58c4a4aeec3b198957d2b7d8",
+    "corpus": "6cffb9f20d82b487e53b14ac28f5bfe0ca342d137bcd02f0331af09efbc7c74a"
+  },
+  "model": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "max_length": 512,
+  "batch": 16,
+  "top_n": 50,
+  "rrf_k": 60,
+  "device": "NVIDIA GeForce RTX 3060",
+  "torch": "2.5.1+cu121",
+  "transformers": "4.44.2",
+  "sentence_transformers": "5.5.1",
+  "numpy": "2.4.6",
+  "python": "3.11.9",
+  "dtype": "torch.float32",
+  "script_sha256": "a6d882cdb850658f746b02601968d333b014d0826e8ebda16445be1062e3b844"
+}

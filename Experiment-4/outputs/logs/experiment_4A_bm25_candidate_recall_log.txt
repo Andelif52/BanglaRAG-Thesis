@@ -1,0 +1,19 @@
+[2026-06-04 18:45:44] ================================================================================
+[2026-06-04 18:45:44] Starting Experiment 4A: BM25 Candidate Pool Recall Analysis
+[2026-06-04 18:45:44] ================================================================================
+[2026-06-04 18:45:44] Loading chunks from: C:\Thesis\Andelif\bnwiki_chunks.jsonl
+[2026-06-04 18:45:50] Loaded chunks: 481,510
+[2026-06-04 18:45:50] Loading QA pairs from: C:\Thesis\Andelif\qa_pairs_clean.json
+[2026-06-04 18:45:50] Loaded QA pairs: 1,957
+[2026-06-04 18:45:50] All QA gold chunk IDs exist in the corpus.
+[2026-06-04 18:45:50] Loading BM25 index from: C:\Thesis\Andelif\Experiment-2\outputs\indexes\bm25.pkl
+[2026-06-04 18:46:05] Generating BM25 top-200 candidates for all queries...
+[2026-06-04 19:48:15] BM25 top-200 generation finished in 3729.61 seconds.
+[2026-06-04 19:48:15] Average BM25 retrieval latency: 1905.78 ms/query.
+[2026-06-04 19:48:15] Saved summary: outputs\results\retrieval_summary_experiment_4A_bm25_candidate_pool.csv
+[2026-06-04 19:48:16] Saved detailed results: outputs\results\detailed_query_results_experiment_4A_bm25_top200.csv
+[2026-06-04 19:48:16] Saved BM25 top-200 candidate cache: outputs\cache\bm25_top200_candidates_experiment_4A.jsonl
+[2026-06-04 19:48:16] ================================================================================
+[2026-06-04 19:48:16] Experiment 4A finished.
+[2026-06-04 19:48:16] Total experiment time: 3752.35 seconds.
+[2026-06-04 19:48:16] ================================================================================

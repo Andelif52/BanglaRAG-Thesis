@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "num_queries": 2004,
+  "cross_encoder_pairs": 100200,
+  "rerank_time_sec": 5888.657910099976,
+  "wall_time_sec_this_run": 5941.0222085000005,
+  "output_sha256": {
+    "detailed_query_results_experiment_10.csv": "5935d00885d61c71a4e3c826cd7b29c0f61fc3ec4438264cb1c006e05da82daa",
+    "retrieval_summary_experiment_10.csv": "088d2224d25d2c9aaa4a9552f17c039de40cf48664ead10cc287d66098aaddcc",
+    "comparison_summary_experiment_10.csv": "3f93f628d7e465109004cb712de067069a9422c09ac2eb30e12d3df89ce31a24",
+    "paired_comparison_experiment_10.csv": "10fb8a79105bd7fd84a2fa3f20d4cf022cb9eebdc7fe7b5552d7acdf0e30601c"
+  },
+  "manifest_sha256": "386c096347971ab0ce94c11cf3d87fd43b7c89f88d0eeed4295e1294339c3952"
+}

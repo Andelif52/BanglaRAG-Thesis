@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE",
+  "num_queries": 2004,
+  "completed_phases": [
+    "e5",
+    "bge"
+  ],
+  "candidate_cache_sha256": {
+    "Dense_BGE_M3_top50_multi_gold.jsonl": "866814c51475b1faa7058d38c9ecb066740e1252535f3e7d28c20cf75fc27e79",
+    "Dense_multilingual_E5_base_top50_multi_gold.jsonl": "646d319c35558432abde0bae0ebe15b9aadcd286a3a45971025e9fde730c7fd6",
+    "Hybrid_RRF_BM25_BGE_M3_top50_multi_gold.jsonl": "a60d710be99368ce5642604024a065c9a56747d21fd0d5d0848034fc44f13939",
+    "Hybrid_RRF_BM25_E5_base_top50_multi_gold.jsonl": "b97d7d757a988c3af8148a9ec07c9129cb768f8f01b72d719991c9908f324b34"
+  },
+  "phase_timings": {
+    "e5": {
+      "query_encode_time_sec": 3.2404882999999245,
+      "dense_search_time_sec": 2.9055439000001115,
+      "index_load_time_sec": 0.34896200000002864,
+      "probe_min_cosine": 1.0,
+      "probe_mean_cosine": 1.0
+    },
+    "bge": {
+      "query_encode_time_sec": 9.696321900000157,
+      "dense_search_time_sec": 3.919700599999942,
+      "index_load_time_sec": 0.44417730000009215,
+      "probe_min_cosine": 0.9999998807907104,
+      "probe_mean_cosine": 1.0
+    }
+  },
+  "wall_time_sec_this_run": 58.902417499999956
+}

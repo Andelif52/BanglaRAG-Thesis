@@ -1,0 +1,87 @@
+[2026-12-11 02:21:50] Validating frozen dataset and corpus; selecting 10+10 questions (seed 42).
+[2026-12-11 02:21:56] Selected 20 questions, 30 unique evidence chunks.
+[2026-12-11 02:21:56] Warming gemma4:e4b-it-qat; 40 answers remaining.
+[2026-12-11 02:22:05] Warm model allocation: {"name": "gemma4:e4b-it-qat", "model": "gemma4:e4b-it-qat", "size": 3287055072, "digest": "ee665637121887cf3befff38abbb1be4ee117c7db867d97a67e29049ecd7e15f", "details": {"parent_model": "", "format": "gguf", "family": "gemma4", "families": ["gemma4"], "parameter_size": "7.5B", "quantization_level": "Q4_0"}, "expires_at": "2026-12-11T02:32:05.522312+06:00", "size_vram": 3287055072, "context_length": 8192, "runner": "llamacpp"}
+[2026-12-11 02:22:05] 1/80 | gemma4:e4b-it-qat | MG_A_634 | no_context | 0.39s | F1=0.333
+[2026-12-11 02:22:06] 2/80 | gemma4:e4b-it-qat | MG_A_634 | gold_evidence | 0.39s | F1=0.600
+[2026-12-11 02:22:07] 3/80 | gemma4:e4b-it-qat | MG_A_1013 | no_context | 0.81s | F1=0.167
+[2026-12-11 02:22:07] 4/80 | gemma4:e4b-it-qat | MG_A_1013 | gold_evidence | 0.81s | F1=0.485
+[2026-12-11 02:22:08] 5/80 | gemma4:e4b-it-qat | MG_A_026 | no_context | 0.41s | F1=0.211
+[2026-12-11 02:22:09] 6/80 | gemma4:e4b-it-qat | MG_A_026 | gold_evidence | 0.55s | F1=0.286
+[2026-12-11 02:22:09] 7/80 | gemma4:e4b-it-qat | MG_A_739 | no_context | 0.47s | F1=0.154
+[2026-12-11 02:22:09] 8/80 | gemma4:e4b-it-qat | MG_A_739 | gold_evidence | 0.38s | F1=0.375
+[2026-12-11 02:22:10] 9/80 | gemma4:e4b-it-qat | MG_A_261 | no_context | 0.40s | F1=0.857
+[2026-12-11 02:22:11] 10/80 | gemma4:e4b-it-qat | MG_A_261 | gold_evidence | 0.73s | F1=0.619
+[2026-12-11 02:22:12] 11/80 | gemma4:e4b-it-qat | MG_A_230 | no_context | 1.88s | F1=0.067
+[2026-12-11 02:22:13] 12/80 | gemma4:e4b-it-qat | MG_A_230 | gold_evidence | 0.40s | F1=0.095
+[2026-12-11 02:22:13] 13/80 | gemma4:e4b-it-qat | MG_A_208 | no_context | 0.25s | F1=0.857
+[2026-12-11 02:22:14] 14/80 | gemma4:e4b-it-qat | MG_A_208 | gold_evidence | 0.68s | F1=0.488
+[2026-12-11 02:22:15] 15/80 | gemma4:e4b-it-qat | MG_A_122 | no_context | 0.77s | F1=0.000
+[2026-12-11 02:22:15] 16/80 | gemma4:e4b-it-qat | MG_A_122 | gold_evidence | 0.43s | F1=0.286
+[2026-12-11 02:22:15] 17/80 | gemma4:e4b-it-qat | MG_A_734 | no_context | 0.40s | F1=0.000
+[2026-12-11 02:22:16] 18/80 | gemma4:e4b-it-qat | MG_A_734 | gold_evidence | 0.42s | F1=0.429
+[2026-12-11 02:22:16] 19/80 | gemma4:e4b-it-qat | MG_A_1004 | no_context | 0.25s | F1=0.333
+[2026-12-11 02:22:17] 20/80 | gemma4:e4b-it-qat | MG_A_1004 | gold_evidence | 0.35s | F1=0.706
+[2026-12-11 02:22:17] 21/80 | gemma4:e4b-it-qat | MG_C_694 | no_context | 0.46s | F1=0.650
+[2026-12-11 02:22:18] 22/80 | gemma4:e4b-it-qat | MG_C_694 | gold_evidence | 0.74s | F1=0.667
+[2026-12-11 02:22:18] 23/80 | gemma4:e4b-it-qat | MG_C_760 | no_context | 0.49s | F1=0.474
+[2026-12-11 02:22:19] 24/80 | gemma4:e4b-it-qat | MG_C_760 | gold_evidence | 0.78s | F1=0.811
+[2026-12-11 02:22:19] 25/80 | gemma4:e4b-it-qat | MG_C_915 | no_context | 0.41s | F1=0.867
+[2026-12-11 02:22:20] 26/80 | gemma4:e4b-it-qat | MG_C_915 | gold_evidence | 0.60s | F1=0.867
+[2026-12-11 02:22:21] 27/80 | gemma4:e4b-it-qat | MG_C_560 | no_context | 0.53s | F1=0.844
+[2026-12-11 02:22:21] 28/80 | gemma4:e4b-it-qat | MG_C_560 | gold_evidence | 0.67s | F1=1.000
+[2026-12-11 02:22:22] 29/80 | gemma4:e4b-it-qat | MG_C_090 | no_context | 0.68s | F1=0.722
+[2026-12-11 02:22:23] 30/80 | gemma4:e4b-it-qat | MG_C_090 | gold_evidence | 0.85s | F1=0.800
+[2026-12-11 02:22:24] 31/80 | gemma4:e4b-it-qat | MG_C_606 | no_context | 0.96s | F1=0.531
+[2026-12-11 02:22:25] 32/80 | gemma4:e4b-it-qat | MG_C_606 | gold_evidence | 1.07s | F1=0.681
+[2026-12-11 02:22:26] 33/80 | gemma4:e4b-it-qat | MG_C_434 | no_context | 0.67s | F1=0.667
+[2026-12-11 02:22:26] 34/80 | gemma4:e4b-it-qat | MG_C_434 | gold_evidence | 0.88s | F1=0.878
+[2026-12-11 02:22:27] 35/80 | gemma4:e4b-it-qat | MG_C_033 | no_context | 0.44s | F1=0.667
+[2026-12-11 02:22:27] 36/80 | gemma4:e4b-it-qat | MG_C_033 | gold_evidence | 0.55s | F1=0.759
+[2026-12-11 02:22:28] 37/80 | gemma4:e4b-it-qat | MG_C_031 | no_context | 0.73s | F1=0.642
+[2026-12-11 02:22:29] 38/80 | gemma4:e4b-it-qat | MG_C_031 | gold_evidence | 0.67s | F1=0.739
+[2026-12-11 02:22:30] 39/80 | gemma4:e4b-it-qat | MG_C_096 | no_context | 0.81s | F1=0.524
+[2026-12-11 02:22:31] 40/80 | gemma4:e4b-it-qat | MG_C_096 | gold_evidence | 0.91s | F1=0.789
+[2026-12-11 02:22:31] Warming qwen3.5:4b-q4_K_M; 40 answers remaining.
+[2026-12-11 02:22:35] Warm model allocation: {"name": "qwen3.5:4b-q4_K_M", "model": "qwen3.5:4b-q4_K_M", "size": 3364911840, "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04", "details": {"parent_model": "", "format": "gguf", "family": "qwen35", "families": ["qwen35"], "parameter_size": "4.2B", "quantization_level": "Q4_K_M"}, "expires_at": "2026-12-11T02:32:35.6107279+06:00", "size_vram": 3364911840, "context_length": 8192, "runner": "llamacpp"}
+[2026-12-11 02:22:36] 41/80 | qwen3.5:4b-q4_K_M | MG_A_634 | no_context | 0.92s | F1=0.160
+[2026-12-11 02:22:37] 42/80 | qwen3.5:4b-q4_K_M | MG_A_634 | gold_evidence | 0.69s | F1=0.600
+[2026-12-11 02:22:38] 43/80 | qwen3.5:4b-q4_K_M | MG_A_1013 | no_context | 1.34s | F1=0.195
+[2026-12-11 02:22:40] 44/80 | qwen3.5:4b-q4_K_M | MG_A_1013 | gold_evidence | 1.81s | F1=0.432
+[2026-12-11 02:22:43] 45/80 | qwen3.5:4b-q4_K_M | MG_A_026 | no_context | 3.00s | F1=0.026 | REVIEW: empty/length/thinking/context flag
+[2026-12-11 02:22:44] 46/80 | qwen3.5:4b-q4_K_M | MG_A_026 | gold_evidence | 0.99s | F1=0.333
+[2026-12-11 02:22:45] 47/80 | qwen3.5:4b-q4_K_M | MG_A_739 | no_context | 0.95s | F1=0.000
+[2026-12-11 02:22:45] 48/80 | qwen3.5:4b-q4_K_M | MG_A_739 | gold_evidence | 0.47s | F1=0.400
+[2026-12-11 02:22:47] 49/80 | qwen3.5:4b-q4_K_M | MG_A_261 | no_context | 1.26s | F1=0.360
+[2026-12-11 02:22:47] 50/80 | qwen3.5:4b-q4_K_M | MG_A_261 | gold_evidence | 0.78s | F1=0.923
+[2026-12-11 02:22:50] 51/80 | qwen3.5:4b-q4_K_M | MG_A_230 | no_context | 3.07s | F1=0.026 | REVIEW: empty/length/thinking/context flag
+[2026-12-11 02:22:52] 52/80 | qwen3.5:4b-q4_K_M | MG_A_230 | gold_evidence | 1.43s | F1=0.065
+[2026-12-11 02:22:53] 53/80 | qwen3.5:4b-q4_K_M | MG_A_208 | no_context | 1.43s | F1=0.286
+[2026-12-11 02:22:55] 54/80 | qwen3.5:4b-q4_K_M | MG_A_208 | gold_evidence | 2.11s | F1=0.339
+[2026-12-11 02:22:56] 55/80 | qwen3.5:4b-q4_K_M | MG_A_122 | no_context | 0.30s | F1=0.000
+[2026-12-11 02:22:56] 56/80 | qwen3.5:4b-q4_K_M | MG_A_122 | gold_evidence | 0.44s | F1=1.000
+[2026-12-11 02:22:59] 57/80 | qwen3.5:4b-q4_K_M | MG_A_734 | no_context | 3.00s | F1=0.028 | REVIEW: empty/length/thinking/context flag
+[2026-12-11 02:23:00] 58/80 | qwen3.5:4b-q4_K_M | MG_A_734 | gold_evidence | 0.62s | F1=0.750
+[2026-12-11 02:23:01] 59/80 | qwen3.5:4b-q4_K_M | MG_A_1004 | no_context | 0.84s | F1=0.333
+[2026-12-11 02:23:01] 60/80 | qwen3.5:4b-q4_K_M | MG_A_1004 | gold_evidence | 0.71s | F1=0.824
+[2026-12-11 02:23:03] 61/80 | qwen3.5:4b-q4_K_M | MG_C_694 | no_context | 1.51s | F1=0.500
+[2026-12-11 02:23:05] 62/80 | qwen3.5:4b-q4_K_M | MG_C_694 | gold_evidence | 1.60s | F1=0.682
+[2026-12-11 02:23:06] 63/80 | qwen3.5:4b-q4_K_M | MG_C_760 | no_context | 0.93s | F1=0.263
+[2026-12-11 02:23:07] 64/80 | qwen3.5:4b-q4_K_M | MG_C_760 | gold_evidence | 1.54s | F1=0.778
+[2026-12-11 02:23:08] 65/80 | qwen3.5:4b-q4_K_M | MG_C_915 | no_context | 0.82s | F1=0.759
+[2026-12-11 02:23:09] 66/80 | qwen3.5:4b-q4_K_M | MG_C_915 | gold_evidence | 1.41s | F1=0.933
+[2026-12-11 02:23:11] 67/80 | qwen3.5:4b-q4_K_M | MG_C_560 | no_context | 1.27s | F1=0.755
+[2026-12-11 02:23:12] 68/80 | qwen3.5:4b-q4_K_M | MG_C_560 | gold_evidence | 1.58s | F1=1.000
+[2026-12-11 02:23:13] 69/80 | qwen3.5:4b-q4_K_M | MG_C_090 | no_context | 1.06s | F1=0.722
+[2026-12-11 02:23:15] 70/80 | qwen3.5:4b-q4_K_M | MG_C_090 | gold_evidence | 1.67s | F1=0.757
+[2026-12-11 02:23:17] 71/80 | qwen3.5:4b-q4_K_M | MG_C_606 | no_context | 2.54s | F1=0.293
+[2026-12-11 02:23:19] 72/80 | qwen3.5:4b-q4_K_M | MG_C_606 | gold_evidence | 1.95s | F1=0.612
+[2026-12-11 02:23:20] 73/80 | qwen3.5:4b-q4_K_M | MG_C_434 | no_context | 1.02s | F1=0.684
+[2026-12-11 02:23:22] 74/80 | qwen3.5:4b-q4_K_M | MG_C_434 | gold_evidence | 1.58s | F1=0.857
+[2026-12-11 02:23:23] 75/80 | qwen3.5:4b-q4_K_M | MG_C_033 | no_context | 0.96s | F1=0.581
+[2026-12-11 02:23:24] 76/80 | qwen3.5:4b-q4_K_M | MG_C_033 | gold_evidence | 1.28s | F1=0.759
+[2026-12-11 02:23:27] 77/80 | qwen3.5:4b-q4_K_M | MG_C_031 | no_context | 2.78s | F1=0.318
+[2026-12-11 02:23:29] 78/80 | qwen3.5:4b-q4_K_M | MG_C_031 | gold_evidence | 1.48s | F1=0.844
+[2026-12-11 02:23:30] 79/80 | qwen3.5:4b-q4_K_M | MG_C_096 | no_context | 1.57s | F1=0.651
+[2026-12-11 02:23:32] 80/80 | qwen3.5:4b-q4_K_M | MG_C_096 | gold_evidence | 1.98s | F1=0.789
+[2026-12-11 02:23:32] PILOT COMPLETE — automatic scores are lexical proxies; human review required.

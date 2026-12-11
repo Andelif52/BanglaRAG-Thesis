@@ -1,0 +1,103 @@
+{
+  "experiment": 8,
+  "phases": {
+    "e5": {
+      "experiment": 8,
+      "phase": "e5",
+      "config": {
+        "model": "intfloat/multilingual-e5-base",
+        "query_prefix": "query: ",
+        "passage_prefix": "passage: ",
+        "dim": 768,
+        "dense": "Dense_multilingual_E5_base",
+        "hybrid": "Hybrid_RRF_BM25_E5_base"
+      },
+      "model_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+      "dataset_sha256": "45129c33e316485eb5c4e21aad93acc74e0009af6780c32bab9e1bc56dfbb9b2",
+      "corpus_sha256": "6cffb9f20d82b487e53b14ac28f5bfe0ca342d137bcd02f0331af09efbc7c74a",
+      "bm25_cache_sha256": "9ec8638b2029dee0266cd0c3f7784d32f9f83e845650b449f400129e38c0b385",
+      "index_sha256": "d77d1bedb668b9623e6bd92695ff79dee902871f4940982f6df5668a365d69f0",
+      "embeddings_sha256": "083b99b1479e7087c33a944352cbe5b09b48077488414f919f617dbfa1a0251f",
+      "chunk_ids_sha256": "72c02d964707d6f21fbedf01e2e902c90c67150ed8f83a57055d3ddd84534ee7",
+      "script_sha256": "fcf52e72dd731468b4caa089aa05d22c08ad71583a826bced56e1b312b1832a2",
+      "batch_size": 16,
+      "max_seq_length": 512,
+      "rrf_k": 60,
+      "top_n": 50,
+      "ks": [
+        1,
+        3,
+        5,
+        10,
+        20,
+        50
+      ],
+      "metrics": [
+        "hit",
+        "recall",
+        "precision",
+        "mrr",
+        "ndcg",
+        "evidence_coverage",
+        "complete_evidence"
+      ],
+      "torch": "2.5.1+cu121",
+      "faiss": "1.14.2",
+      "numpy": "2.4.6",
+      "sentence_transformers": "5.5.1",
+      "transformers": "4.44.2",
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "faiss_cpu_threads": 12,
+      "python": "3.11.9"
+    },
+    "bge": {
+      "experiment": 8,
+      "phase": "bge",
+      "config": {
+        "model": "BAAI/bge-m3",
+        "query_prefix": "",
+        "passage_prefix": "",
+        "dim": 1024,
+        "dense": "Dense_BGE_M3",
+        "hybrid": "Hybrid_RRF_BM25_BGE_M3"
+      },
+      "model_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "dataset_sha256": "45129c33e316485eb5c4e21aad93acc74e0009af6780c32bab9e1bc56dfbb9b2",
+      "corpus_sha256": "6cffb9f20d82b487e53b14ac28f5bfe0ca342d137bcd02f0331af09efbc7c74a",
+      "bm25_cache_sha256": "9ec8638b2029dee0266cd0c3f7784d32f9f83e845650b449f400129e38c0b385",
+      "index_sha256": "5088101cc365d20fa7a76e5e26a3dc6d7a58144c9c21c1595373efb4e142ef61",
+      "embeddings_sha256": "7342ffb8fb86efd2f0dea753c140ccbc05b9920cc7370115482a82d24219b0fb",
+      "chunk_ids_sha256": "72c02d964707d6f21fbedf01e2e902c90c67150ed8f83a57055d3ddd84534ee7",
+      "script_sha256": "fcf52e72dd731468b4caa089aa05d22c08ad71583a826bced56e1b312b1832a2",
+      "batch_size": 16,
+      "max_seq_length": 512,
+      "rrf_k": 60,
+      "top_n": 50,
+      "ks": [
+        1,
+        3,
+        5,
+        10,
+        20,
+        50
+      ],
+      "metrics": [
+        "hit",
+        "recall",
+        "precision",
+        "mrr",
+        "ndcg",
+        "evidence_coverage",
+        "complete_evidence"
+      ],
+      "torch": "2.5.1+cu121",
+      "faiss": "1.14.2",
+      "numpy": "2.4.6",
+      "sentence_transformers": "5.5.1",
+      "transformers": "4.44.2",
+      "gpu": "NVIDIA GeForce RTX 3060",
+      "faiss_cpu_threads": 12,
+      "python": "3.11.9"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[2026-12-08 08:25:52] EXPERIMENT 8 START — physical Experiment-3 dense/RRF, multiple gold.
+[2026-12-08 08:25:53] Checked 100,000 corpus rows
+[2026-12-08 08:25:54] Checked 200,000 corpus rows
+[2026-12-08 08:25:55] Checked 300,000 corpus rows
+[2026-12-08 08:25:56] Checked 400,000 corpus rows
+[2026-12-08 08:25:57] All QA/cache rows aligned; all 126 BM25 baseline summary metrics match Experiment 6.
+[2026-12-08 08:26:02] GPU: NVIDIA GeForce RTX 3060; CPU FAISS threads: 12
+[2026-12-08 08:26:09] e5: checking artifact hashes; model snapshot d128750597153bb5987e10b1c3493a34e5a4502a
+[2026-12-08 08:26:11] e5: loading existing CPU FAISS index (no corpus encoding).
+[2026-12-08 08:26:13] All 481,510 FAISS vectors exactly match saved normalized embeddings.
+[2026-12-08 08:26:13] e5: loading local model intfloat/multilingual-e5-base.
+[2026-12-08 08:26:16] e5: 16 corpus probe minimum cosine=1.00000000; mean=1.00000000
+[2026-12-08 08:26:16] e5: encoding 2,004 new questions on CUDA.
+[2026-12-08 08:26:19] e5: searching entire 481,510-chunk CPU index, top 50.
+[2026-12-08 08:26:22] e5: dense phase checkpoint saved. Encoding 3.24s; FAISS search 2.91s.
+[2026-12-08 08:26:24] e5: dense and RRF results saved.
+[2026-12-08 08:26:24] bge: checking artifact hashes; model snapshot 5617a9f61b028005a4858fdac845db406aefb181
+[2026-12-08 08:26:26] bge: loading existing CPU FAISS index (no corpus encoding).
+[2026-12-08 08:26:28] All 481,510 FAISS vectors exactly match saved normalized embeddings.
+[2026-12-08 08:26:28] bge: loading local model BAAI/bge-m3.
+[2026-12-08 08:26:33] bge: 16 corpus probe minimum cosine=0.99999988; mean=1.00000000
+[2026-12-08 08:26:33] bge: encoding 2,004 new questions on CUDA.
+[2026-12-08 08:26:42] bge: searching entire 481,510-chunk CPU index, top 50.
+[2026-12-08 08:26:46] bge: dense phase checkpoint saved. Encoding 9.70s; FAISS search 3.92s.
+[2026-12-08 08:26:48] bge: dense and RRF results saved.
+[2026-12-08 08:26:50] EXPERIMENT 8 COMPLETE
